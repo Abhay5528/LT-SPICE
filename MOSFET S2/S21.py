@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # CSV read
-df = pd.read_csv("MOSFET_data1.txt", sep='\t')
+df = pd.read_csv("MOSFET_data1_1.1.txt", sep='\t')
 
 # Check column names
 print(df.columns.tolist())
